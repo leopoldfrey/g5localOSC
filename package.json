@@ -8,7 +8,10 @@
   "dependencies": {
     "express": "^5.2.1",
     "osc": "^2.4.5",
-    "ws": "^8.23.0"
+    "ws": "^8.23.1"
+  },
+  "overrides": {
+    "ws": "$ws"
   },
   "engines": {
     "node": ">=18.0.0"
